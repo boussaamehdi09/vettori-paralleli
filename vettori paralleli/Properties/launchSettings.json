@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "vettori paralleli": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
